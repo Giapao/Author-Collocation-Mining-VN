@@ -1,0 +1,49 @@
+﻿work_id,author_id,author_name,title,year,split,sentences,tokens,word_tokens,unique_words,proper_noun_tokens,avg_sent_len_words
+hbc_01,ho_bieu_chanh,Hồ Biểu Chánh,Con nhà nghèo (Chương 1–2),1930,train,215,3746,3212,704,229,14.94
+hbc_02,ho_bieu_chanh,Hồ Biểu Chánh,Cha con nghĩa nặng (Chương I–II),1929,train,342,6583,5653,1149,283,16.53
+hbc_03,ho_bieu_chanh,Hồ Biểu Chánh,Bỏ vợ (Chương 1–2),1933,train,264,4734,3960,949,188,15.0
+hbc_04,ho_bieu_chanh,Hồ Biểu Chánh,Bỏ chồng (Chương 1–2),1938,train,256,4625,3916,918,100,15.3
+hbc_05,ho_bieu_chanh,Hồ Biểu Chánh,Khóc thầm (Chương I–II),1929,train,252,5617,4807,1173,141,19.08
+hbc_06,ho_bieu_chanh,Hồ Biểu Chánh,Lạc đường (Chương I–II),1932,train,303,5450,4590,991,196,15.15
+hbc_07,ho_bieu_chanh,Hồ Biểu Chánh,Cười gượng (Chương I–II),1935,train,876,15934,13560,1648,513,15.48
+hbc_08,ho_bieu_chanh,Hồ Biểu Chánh,Cư Kỉnh (Chương 1–2),1941,train,321,6188,5294,1135,166,16.49
+hbc_09,ho_bieu_chanh,Hồ Biểu Chánh,Hai vợ (Chương 1–2),1939,dev,169,3312,2867,952,197,16.96
+hbc_10,ho_bieu_chanh,Hồ Biểu Chánh,Nợ tình (Chương I–II),1937,dev,696,13528,11915,1943,520,17.12
+hbc_11,ho_bieu_chanh,Hồ Biểu Chánh,Ai làm được (Chương I–II),1912,test,419,10554,9238,1590,349,22.05
+hbc_12,ho_bieu_chanh,Hồ Biểu Chánh,Lòng dạ đàn bà (Chương 1–2),1930,test,327,5753,4709,1109,185,14.4
+nc_01,nam_cao,Nam Cao,Một bữa no,1943,train,369,3972,3332,901,16,9.03
+nc_02,nam_cao,Nam Cao,Lão Hạc,1943,train,301,3924,3288,810,36,10.92
+nc_03,nam_cao,Nam Cao,Chí Phèo,1941,train,885,13462,11382,2018,200,12.86
+nc_04,nam_cao,Nam Cao,Đời thừa,1943,train,348,4833,4089,1093,129,11.75
+nc_05,nam_cao,Nam Cao,Trăng sáng,1942,train,264,3685,3168,931,120,12.0
+nc_06,nam_cao,Nam Cao,Nghèo,1940,train,112,1766,1467,533,27,13.1
+nc_07,nam_cao,Nam Cao,Một đám cưới,1944,train,397,6116,5128,1070,65,12.92
+nc_08,nam_cao,Nam Cao,Dì Hảo,1942,train,219,3376,2917,848,33,13.32
+nc_09,nam_cao,Nam Cao,Tư cách mõ,1943,dev,201,2843,2379,720,17,11.84
+nc_10,nam_cao,Nam Cao,Mua nhà,1943,dev,288,2949,2494,754,17,8.66
+nc_11,nam_cao,Nam Cao,Đôi mắt,1948,test,356,5493,4732,1214,105,13.29
+nc_12,nam_cao,Nam Cao,Trẻ con không được ăn thịt chó,1943,test,426,4621,3885,1104,45,9.12
+ntt_01,ngo_tat_to,Ngô Tất Tố,Việc làng: Con gà thờ,1940,train,173,3210,2777,834,5,16.05
+ntt_02,ngo_tat_to,Ngô Tất Tố,Việc làng: Cái án ông cụ,1940,train,81,1405,1177,549,27,14.53
+ntt_03,ngo_tat_to,Ngô Tất Tố,Việc làng: Cỗ oản tuần sóc,1940,train,93,2007,1722,655,13,18.52
+ntt_04,ngo_tat_to,Ngô Tất Tố,Việc làng: Góc chiếu giữa đình,1940,train,88,1529,1302,510,20,14.8
+ntt_05,ngo_tat_to,Ngô Tất Tố,Việc làng: Miếng thịt giỗ hậu,1940,train,91,1567,1340,563,19,14.73
+ntt_06,ngo_tat_to,Ngô Tất Tố,Việc làng: Một tiệc ăn vạ,1940,train,81,1620,1336,489,13,16.49
+ntt_07,ngo_tat_to,Ngô Tất Tố,Việc làng: Nghệ thuật băm thịt gà,1940,train,102,1655,1415,547,13,13.87
+ntt_08,ngo_tat_to,Ngô Tất Tố,Lều chõng (Chương 1–3),1939,train,572,10083,8622,2012,108,15.07
+ntt_09,ngo_tat_to,Ngô Tất Tố,Việc làng: Một đám vào ngôi,1940,dev,122,2196,1860,675,36,15.25
+ntt_10,ngo_tat_to,Ngô Tất Tố,Việc làng: Đôi giày mất dạy,1940,dev,69,1448,1233,514,8,17.87
+ntt_11,ngo_tat_to,Ngô Tất Tố,Tắt đèn (Chương I–III),1939,test,250,4637,3962,1276,31,15.85
+ntt_12,ngo_tat_to,Ngô Tất Tố,Việc làng: Món nợ chung thân,1940,test,85,1708,1423,523,16,16.74
+tl_01,thach_lam,Thạch Lam,Hai đứa trẻ,1938,train,151,2865,2492,805,108,16.5
+tl_02,thach_lam,Thạch Lam,Dưới bóng hoàng lan,1942,train,157,2181,1790,609,85,11.4
+tl_03,thach_lam,Thạch Lam,Gió lạnh đầu mùa,1937,train,117,2059,1748,569,114,14.94
+tl_04,thach_lam,Thạch Lam,Nhà mẹ Lê,1937,train,111,2230,1960,678,64,17.66
+tl_05,thach_lam,Thạch Lam,Cô hàng xén,1942,train,308,5065,4316,1086,133,14.01
+tl_06,thach_lam,Thạch Lam,Một cơn giận,1937,train,125,2112,1835,607,11,14.68
+tl_07,thach_lam,Thạch Lam,Đói,1937,train,182,3162,2693,808,57,14.8
+tl_08,thach_lam,Thạch Lam,Sợi tóc,1942,train,192,2911,2438,690,41,12.7
+tl_09,thach_lam,Thạch Lam,Nắng trong vườn,1938,dev,303,6181,5355,1251,138,17.67
+tl_10,thach_lam,Thạch Lam,Tối ba mươi,1942,dev,159,1898,1557,587,81,9.79
+tl_11,thach_lam,Thạch Lam,Trở về,1937,test,148,2213,1873,611,57,12.66
+tl_12,thach_lam,Thạch Lam,Trong bóng tối buổi chiều,1938,test,85,1506,1316,506,85,15.48

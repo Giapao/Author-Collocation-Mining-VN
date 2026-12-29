@@ -1,0 +1,24 @@
+# Môi trường ảo Python (tránh đẩy ~450MB thư viện lên GitHub)
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Tệp khóa tạm của Microsoft Office và LibreOffice
+~$*
+.~lock.*
+*.tmp
+
+# Công cụ Java dung lượng lớn (tải riêng theo hướng dẫn README)
+**/tools/spmf/*.jar
+**/tools/VnCoreNLP/*.jar
+**/tools/VnCoreNLP/models/
+
+# Hệ điều hành & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

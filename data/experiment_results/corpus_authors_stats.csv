@@ -1,0 +1,5 @@
+﻿author_id,author_name,total_works,train_works,dev_works,test_works,total_sentences,train_sentences,dev_sentences,test_sentences,total_tokens,total_word_tokens,avg_sent_len_words
+thach_lam,Thạch Lam,12,8,2,2,2038,1343,462,233,34383,29373,14.41
+nam_cao,Nam Cao,12,8,2,2,4166,2895,489,782,57040,48261,11.58
+ngo_tat_to,Ngô Tất Tố,12,8,2,2,1807,1281,191,335,33065,28169,15.59
+ho_bieu_chanh,Hồ Biểu Chánh,12,8,2,2,4440,2829,865,746,86024,73721,16.6

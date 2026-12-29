@@ -1,0 +1,386 @@
+[
+  {
+    "work_id": "tl_01",
+    "author_id": "thach_lam",
+    "split": "train",
+    "pdf_pages": 5,
+    "ok_pages": 5,
+    "sentence_count": 151
+  },
+  {
+    "work_id": "tl_02",
+    "author_id": "thach_lam",
+    "split": "train",
+    "pdf_pages": 5,
+    "ok_pages": 5,
+    "sentence_count": 157
+  },
+  {
+    "work_id": "tl_03",
+    "author_id": "thach_lam",
+    "split": "train",
+    "pdf_pages": 4,
+    "ok_pages": 4,
+    "sentence_count": 117
+  },
+  {
+    "work_id": "tl_04",
+    "author_id": "thach_lam",
+    "split": "train",
+    "pdf_pages": 4,
+    "ok_pages": 4,
+    "sentence_count": 111
+  },
+  {
+    "work_id": "tl_05",
+    "author_id": "thach_lam",
+    "split": "train",
+    "pdf_pages": 8,
+    "ok_pages": 8,
+    "sentence_count": 308
+  },
+  {
+    "work_id": "tl_06",
+    "author_id": "thach_lam",
+    "split": "train",
+    "pdf_pages": 4,
+    "ok_pages": 4,
+    "sentence_count": 125
+  },
+  {
+    "work_id": "tl_07",
+    "author_id": "thach_lam",
+    "split": "train",
+    "pdf_pages": 6,
+    "ok_pages": 6,
+    "sentence_count": 182
+  },
+  {
+    "work_id": "tl_08",
+    "author_id": "thach_lam",
+    "split": "train",
+    "pdf_pages": 5,
+    "ok_pages": 5,
+    "sentence_count": 192
+  },
+  {
+    "work_id": "tl_09",
+    "author_id": "thach_lam",
+    "split": "dev",
+    "pdf_pages": 10,
+    "ok_pages": 10,
+    "sentence_count": 303
+  },
+  {
+    "work_id": "tl_10",
+    "author_id": "thach_lam",
+    "split": "dev",
+    "pdf_pages": 4,
+    "ok_pages": 4,
+    "sentence_count": 159
+  },
+  {
+    "work_id": "tl_11",
+    "author_id": "thach_lam",
+    "split": "test",
+    "pdf_pages": 4,
+    "ok_pages": 4,
+    "sentence_count": 148
+  },
+  {
+    "work_id": "tl_12",
+    "author_id": "thach_lam",
+    "split": "test",
+    "pdf_pages": 3,
+    "ok_pages": 3,
+    "sentence_count": 85
+  },
+  {
+    "work_id": "nc_01",
+    "author_id": "nam_cao",
+    "split": "train",
+    "pdf_pages": 6,
+    "ok_pages": 6,
+    "sentence_count": 369
+  },
+  {
+    "work_id": "nc_02",
+    "author_id": "nam_cao",
+    "split": "train",
+    "pdf_pages": 6,
+    "ok_pages": 6,
+    "sentence_count": 301
+  },
+  {
+    "work_id": "nc_03",
+    "author_id": "nam_cao",
+    "split": "train",
+    "pdf_pages": 18,
+    "ok_pages": 18,
+    "sentence_count": 885
+  },
+  {
+    "work_id": "nc_04",
+    "author_id": "nam_cao",
+    "split": "train",
+    "pdf_pages": 7,
+    "ok_pages": 7,
+    "sentence_count": 348
+  },
+  {
+    "work_id": "nc_05",
+    "author_id": "nam_cao",
+    "split": "train",
+    "pdf_pages": 5,
+    "ok_pages": 5,
+    "sentence_count": 264
+  },
+  {
+    "work_id": "nc_06",
+    "author_id": "nam_cao",
+    "split": "train",
+    "pdf_pages": 4,
+    "ok_pages": 4,
+    "sentence_count": 112
+  },
+  {
+    "work_id": "nc_07",
+    "author_id": "nam_cao",
+    "split": "train",
+    "pdf_pages": 9,
+    "ok_pages": 9,
+    "sentence_count": 397
+  },
+  {
+    "work_id": "nc_08",
+    "author_id": "nam_cao",
+    "split": "train",
+    "pdf_pages": 5,
+    "ok_pages": 5,
+    "sentence_count": 219
+  },
+  {
+    "work_id": "nc_09",
+    "author_id": "nam_cao",
+    "split": "dev",
+    "pdf_pages": 4,
+    "ok_pages": 4,
+    "sentence_count": 201
+  },
+  {
+    "work_id": "nc_10",
+    "author_id": "nam_cao",
+    "split": "dev",
+    "pdf_pages": 4,
+    "ok_pages": 4,
+    "sentence_count": 288
+  },
+  {
+    "work_id": "nc_11",
+    "author_id": "nam_cao",
+    "split": "test",
+    "pdf_pages": 9,
+    "ok_pages": 9,
+    "sentence_count": 356
+  },
+  {
+    "work_id": "nc_12",
+    "author_id": "nam_cao",
+    "split": "test",
+    "pdf_pages": 7,
+    "ok_pages": 7,
+    "sentence_count": 426
+  },
+  {
+    "work_id": "ntt_01",
+    "author_id": "ngo_tat_to",
+    "split": "train",
+    "pdf_pages": 4,
+    "ok_pages": 4,
+    "sentence_count": 173
+  },
+  {
+    "work_id": "ntt_02",
+    "author_id": "ngo_tat_to",
+    "split": "train",
+    "pdf_pages": 2,
+    "ok_pages": 2,
+    "sentence_count": 81
+  },
+  {
+    "work_id": "ntt_03",
+    "author_id": "ngo_tat_to",
+    "split": "train",
+    "pdf_pages": 3,
+    "ok_pages": 3,
+    "sentence_count": 93
+  },
+  {
+    "work_id": "ntt_04",
+    "author_id": "ngo_tat_to",
+    "split": "train",
+    "pdf_pages": 2,
+    "ok_pages": 2,
+    "sentence_count": 88
+  },
+  {
+    "work_id": "ntt_05",
+    "author_id": "ngo_tat_to",
+    "split": "train",
+    "pdf_pages": 3,
+    "ok_pages": 3,
+    "sentence_count": 91
+  },
+  {
+    "work_id": "ntt_06",
+    "author_id": "ngo_tat_to",
+    "split": "train",
+    "pdf_pages": 3,
+    "ok_pages": 3,
+    "sentence_count": 81
+  },
+  {
+    "work_id": "ntt_07",
+    "author_id": "ngo_tat_to",
+    "split": "train",
+    "pdf_pages": 3,
+    "ok_pages": 3,
+    "sentence_count": 102
+  },
+  {
+    "work_id": "ntt_08",
+    "author_id": "ngo_tat_to",
+    "split": "train",
+    "pdf_pages": 17,
+    "ok_pages": 17,
+    "sentence_count": 572
+  },
+  {
+    "work_id": "ntt_09",
+    "author_id": "ngo_tat_to",
+    "split": "dev",
+    "pdf_pages": 4,
+    "ok_pages": 4,
+    "sentence_count": 122
+  },
+  {
+    "work_id": "ntt_10",
+    "author_id": "ngo_tat_to",
+    "split": "dev",
+    "pdf_pages": 2,
+    "ok_pages": 2,
+    "sentence_count": 69
+  },
+  {
+    "work_id": "ntt_11",
+    "author_id": "ngo_tat_to",
+    "split": "test",
+    "pdf_pages": 9,
+    "ok_pages": 9,
+    "sentence_count": 250
+  },
+  {
+    "work_id": "ntt_12",
+    "author_id": "ngo_tat_to",
+    "split": "test",
+    "pdf_pages": 3,
+    "ok_pages": 3,
+    "sentence_count": 85
+  },
+  {
+    "work_id": "hbc_01",
+    "author_id": "ho_bieu_chanh",
+    "split": "train",
+    "pdf_pages": 7,
+    "ok_pages": 7,
+    "sentence_count": 215
+  },
+  {
+    "work_id": "hbc_02",
+    "author_id": "ho_bieu_chanh",
+    "split": "train",
+    "pdf_pages": 11,
+    "ok_pages": 11,
+    "sentence_count": 342
+  },
+  {
+    "work_id": "hbc_03",
+    "author_id": "ho_bieu_chanh",
+    "split": "train",
+    "pdf_pages": 9,
+    "ok_pages": 9,
+    "sentence_count": 264
+  },
+  {
+    "work_id": "hbc_04",
+    "author_id": "ho_bieu_chanh",
+    "split": "train",
+    "pdf_pages": 9,
+    "ok_pages": 9,
+    "sentence_count": 256
+  },
+  {
+    "work_id": "hbc_05",
+    "author_id": "ho_bieu_chanh",
+    "split": "train",
+    "pdf_pages": 10,
+    "ok_pages": 10,
+    "sentence_count": 252
+  },
+  {
+    "work_id": "hbc_06",
+    "author_id": "ho_bieu_chanh",
+    "split": "train",
+    "pdf_pages": 10,
+    "ok_pages": 10,
+    "sentence_count": 303
+  },
+  {
+    "work_id": "hbc_07",
+    "author_id": "ho_bieu_chanh",
+    "split": "train",
+    "pdf_pages": 26,
+    "ok_pages": 26,
+    "sentence_count": 876
+  },
+  {
+    "work_id": "hbc_08",
+    "author_id": "ho_bieu_chanh",
+    "split": "train",
+    "pdf_pages": 11,
+    "ok_pages": 11,
+    "sentence_count": 321
+  },
+  {
+    "work_id": "hbc_09",
+    "author_id": "ho_bieu_chanh",
+    "split": "dev",
+    "pdf_pages": 6,
+    "ok_pages": 6,
+    "sentence_count": 169
+  },
+  {
+    "work_id": "hbc_10",
+    "author_id": "ho_bieu_chanh",
+    "split": "dev",
+    "pdf_pages": 21,
+    "ok_pages": 21,
+    "sentence_count": 696
+  },
+  {
+    "work_id": "hbc_11",
+    "author_id": "ho_bieu_chanh",
+    "split": "test",
+    "pdf_pages": 17,
+    "ok_pages": 17,
+    "sentence_count": 419
+  },
+  {
+    "work_id": "hbc_12",
+    "author_id": "ho_bieu_chanh",
+    "split": "test",
+    "pdf_pages": 10,
+    "ok_pages": 10,
+    "sentence_count": 327
+  }
+]
